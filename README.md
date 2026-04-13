@@ -39,7 +39,7 @@ Output — Results written to CSV (for video) or displayed via Flask (for images
 
 ⚙️ Setup & Installation
 1. Clone the repository
-bashgit clone https://github.com/YOUR_USERNAME/alpr-yolov8.git
+bashgit clone https://github.com/Probly-Arsh/alpr-yolov8.git
 cd alpr-yolov8
 2. Install dependencies
 bashpip install -r requirements.txt
